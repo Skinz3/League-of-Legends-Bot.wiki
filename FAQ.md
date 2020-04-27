@@ -11,4 +11,4 @@
 
 > How can i choose my champion when i start a coop game ?
 
-* Go to `Binaries/Patterns/startCoop.lua` and modify variable `CHAMPION`
+* Go to `Binaries/Patterns/startCoop.lua` and modify variable `SELECTED_CHAMPION`
