@@ -1,4 +1,4 @@
-* Win Api
+# Win Api
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
@@ -22,7 +22,7 @@
 | `waitForImage` | `void` |  `(string image)` Wait util the **image** is displayed on screen (**image** must exists in `/Binaries/Images/`) |
 | `leftClickImage` | `void` |  `(string image)` Right click the first **image** founded on screen (**image** must exists in `/Binaries/Images/`) |
 
-* Game Api (Beta)
+# Game Api (Beta)
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
