@@ -1,6 +1,6 @@
 > Is LeagueBot free ?
 
-This league of legends bot will is totally free and opensource. 
+* This league of legends bot will is totally free and opensource. 
 
 > The bot is stuck and cannot detect game client what can i do ?
 
