@@ -1,6 +1,7 @@
 <p align="center">
   <img  src="https://raw.githubusercontent.com/Skinz3/League-Of-Legends-BOT/master/icon.jpg">
 </p>
+
 Welcome to the League-Of-Legends-BOT wiki!
 
-
+-Api Documentation
