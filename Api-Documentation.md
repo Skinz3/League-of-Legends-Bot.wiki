@@ -1,3 +1,5 @@
+LeagueBot provide a C# Api that can be used in Lua scripts. Here is function documentation : 
+
 # Win Api
 
 | Function | Return Type | Description |
