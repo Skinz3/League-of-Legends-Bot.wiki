@@ -1,4 +1,4 @@
-LeagueBot provide a C# Api that can be used in Lua scripts. Here is function documentation : 
+LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/`)
 
 # Win Api
 
