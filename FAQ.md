@@ -7,4 +7,4 @@
 
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
 * Go to the game Options->Interface and click `restore defaults`
-If the bot is still stuck please #developper on discord ! 
+* If the bot is still stuck please #developper on discord ! 
