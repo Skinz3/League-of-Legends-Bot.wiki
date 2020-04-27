@@ -4,6 +4,8 @@
 
 # Welcome to the LeagueBot wiki!
 
+### [How to make it work](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/How-)
+
 ### [Api Documentation](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/Api-Documentation)
 
 ### [FAQ](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/FAQ)
