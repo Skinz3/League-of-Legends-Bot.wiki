@@ -38,3 +38,4 @@
 | `talk` | `void` |  `(string message)` Talk in ally chat channel |
 | `castSpell` | `void` |  `(int indice,int x,int y)` Cast a spell at position (**x**,**y**). **indice** range is 1 (Q) to 4 (Ultimate)   |
 | `playerAlive` | `void` | Return true if your player is alive.  |
+| `toggleCamera` | `void` | Toggle camera mode (locked / free).  |
