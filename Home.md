@@ -4,4 +4,4 @@
 
 # Welcome to the LeagueBot wiki!
 
--Api Documentation
+-[Api Documentation](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/Api-Documentation)
