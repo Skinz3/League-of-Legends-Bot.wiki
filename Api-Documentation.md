@@ -36,3 +36,5 @@
 | `getHealthPercent` | `int` |  Return your player health percentage |
 | `getManaPercent` | `int` |  Return your player mana percentage |
 | `talk` | `void` |  `(string message)` Talk in ally chat channel |
+| `talk` | `void` |  `(string message)` Talk in ally chat channel |
+| `talk` | `void` |  `(string message)` Talk in ally chat channel |
