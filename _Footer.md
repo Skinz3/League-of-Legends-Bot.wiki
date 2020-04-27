@@ -1,1 +1,1 @@
-Feel free to ask questions on our discord ! 
+Feel free to ask questions on our discord server! 
