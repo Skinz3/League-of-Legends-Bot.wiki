@@ -19,10 +19,15 @@
 | `executePattern` | `void` |  `(string patternName)` Execute pattern **pattern name** |
 | `log` | `void` |  `(string message)` Log **message** in the console |
 | `wait` | `void` |  `(int duration)` Wait (**duration** is in milliseconds) |
+
+# Image Api 
+
 | `waitForImage` | `void` |  `(string image)` Wait util the **image** is displayed on screen (**image** must exists in `/Binaries/Images/`) |
 | `leftClickImage` | `void` |  `(string image)` Right click the first **image** founded on screen (**image** must exists in `/Binaries/Images/`) |
+| `waitForText2` | `void` |  `(string text)` Wait until **text** is displayed on screen  |
+| `textExists` | `void` |  `(string text)` Return true if **text** is displayed on screen  |
 
-# Game Api (Beta)
+# Game Api 
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
