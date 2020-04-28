@@ -13,7 +13,7 @@
 
 * Go to `Binaries/Patterns/startCoop.lua` and modify variable `SELECTED_CHAMPION`
 
-> `Unable to set league of legends settings. (Probably due to permission restrictions.)`
+> Bot warning: `Unable to set league of legends settings. (Probably due to permission restrictions.)`
 
 * Try to run LeagueBot as administrator.
 * If that doesn't solve the problem set your league settings manually:
