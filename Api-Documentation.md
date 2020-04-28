@@ -48,4 +48,4 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 | `toogleShop` | `void` | Toogle shop open/close.  |
 | `buyItem` | `void` |`(int indice)` Buy an item in shop |
 | `talk` | `void` |`(string message)` Talk in ally channel |
-| `moveCenterScreen` | `void` | Right click on center of the screen |
+| `moveCenterScreen` | `void` | Right click on center of the camera screen |
