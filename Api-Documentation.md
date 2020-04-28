@@ -20,10 +20,10 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
-| `waitForImage` | `void` |  `(string image)` Wait util the **image** is displayed on screen (**image** must exists in `/Binaries/Images/`) |
-| `leftClickImage` | `void` |  `(string image)` Right click the first **image** founded on screen (**image** must exists in `/Binaries/Images/`) |
-| `waitForText2` | `void` |  `(string text)` Wait until **text** is displayed on screen  |
-| `textExists` | `void` |  `(string text)` Return true if **text** is displayed on screen  |
+| `clickPlayButton` | `void` | `Homescreen` Click the 'Play' button |
+| `clickCoopvsIAText` | `void` | `Homescreen` Click the 'Coop vs IA' button  |
+| `clickIntroText` | `void` |  `Homescreen` Click the `Intro` button  |
+| `clickIntermediateText` | `void` | `Homescreen` Click the `Intermediate` button  |
 
 # Game Api 
 
