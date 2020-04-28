@@ -4,15 +4,17 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
+| `log` | `void` |  `(string message)` Log **message** in the console |
+| `wait` | `void` |  `(int duration)` Wait (**duration** is in milliseconds) |
+| `executePattern` | `void` |  `(string patternName)` Execute pattern **pattern name** |
 | `waitUntilProcessBounds` | `void` |  `(string processName,int width,int height)` Pause bot until process rect bounds is width * heigth |
 | `isProcessOpen` | `bool` |  `(string processName)` Return state of the process |
 | `centerProcess` | `void` |  `(string processName)` Center process windows relatively to screen size |
 | `bringProcessToFront` | `void` |  `(string processName)` Bring process window to front |
 | `waitProcessOpen` | `void` |  `(string processName)` Pause bot until the process open |
 | `centerProcess` | `void` |  `(string processName)` Center process windows relatively to screen size |
-| `executePattern` | `void` |  `(string patternName)` Execute pattern **pattern name** |
-| `log` | `void` |  `(string message)` Log **message** in the console |
-| `wait` | `void` |  `(int duration)` Wait (**duration** is in milliseconds) |
+
+
 
 # Client Api 
 
