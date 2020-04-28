@@ -36,9 +36,16 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
-| `getHealthPercent` | `int` |  Return your player health percentage |
-| `getManaPercent` | `int` |  Return your player mana percentage |
-| `talk` | `void` |  `(string message)` Talk in ally chat channel |
+| `waitUntilGameStart` | `void` |  Wait until the game start |
+| `isBlueSide` | `bool` |  Return **true** if your player is blue side |
+| `isPlayerAlive` | `bool` | Return **true** if your player is alive |
+| `getHealthPercent` | `int` | Return your player life percentage.  |
+| `getManaPercent` | `int` | Return your player mana percentage.  |
 | `castSpell` | `void` |  `(int indice,int x,int y)` Cast a spell at position (**x**,**y**). **indice** range is 1 (Q) to 4 (Ultimate)   |
-| `playerAlive` | `void` | Return true if your player is alive.  |
-| `toggleCamera` | `void` | Toggle camera mode (locked / free).  |
+| `upgradeSpell` | `int` | `(int indice)` Upgrade a spell, **indice** range is 1 (Q) to 4 (Ultimate)    |
+| `toggleCamera` | `void` | Toogle camera locked / free.  |
+| `lockAlly` | `void` | `(int allyIndice)` Lock camera on ally no `allyIndice`. range is 1 to 5 |
+| `toogleShop` | `void` | Toogle shop open/close.  |
+| `buyItem` | `void` |`(int indice)` Buy an item in shop |
+| `talk` | `void` |`(string message)` Talk in ally channel |
+| `moveCenterScreen` | `void` | Right click on center of the screen |
