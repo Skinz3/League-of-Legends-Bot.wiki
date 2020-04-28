@@ -13,7 +13,7 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 | `bringProcessToFront` | `void` |  `(string processName)` Bring process window to front |
 | `waitProcessOpen` | `void` |  `(string processName)` Pause bot until the process open |
 | `centerProcess` | `void` |  `(string processName)` Center process windows relatively to screen size |
-
+| `inputWords` | `void` |  `(string words)` Press *words* keyboard keys |
 
 
 # Client Api 
