@@ -20,10 +20,18 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
-| `clickPlayButton` | `void` | `Homescreen` Click the 'Play' button |
-| `clickCoopvsIAText` | `void` | `Homescreen` Click the 'Coop vs IA' button  |
-| `clickIntroText` | `void` |  `Homescreen` Click the `Intro` button  |
-| `clickIntermediateText` | `void` | `Homescreen` Click the `Intermediate` button  |
+| `clickPlayButton` | `void` | Click the 'Play' button |
+| `clickCoopvsIAText` | `void` | Click the 'Coop vs IA' button  |
+| `clickIntroText` | `void` |  Click the `Intro` button  |
+| `clickIntermediateText` | `void` | Click the `Intermediate` button  |
+
+| `clickConfirmButton` | `void` |  Click the `Confirm` button  |
+| `clickFindMatchButton` | `void` |  Click the `Find match` button  |
+| `clickChampSearch` | `void` | Click the `Champ Search` text box (before inputs)  |
+| `mustSelectChamp` | `bool` | return **true** if we are in champ select  |
+| `lockChampion` | `void` | Lock selected champion , Click `Lock in` button  |
+| `acceptMatch` | `void` | Accept a match  |
+| `selectFirstChampion` | `void` | Select the first champion in champion list  |
 
 # Game Api 
 
