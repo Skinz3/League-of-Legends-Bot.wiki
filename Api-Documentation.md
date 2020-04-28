@@ -1,17 +1,9 @@
 LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/`)
 
-# Win Api
+# Bot Api
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
-| `keyUp` | `void` |  `(string key)` Release a keyboard key |
-| `keyDown` | `void` | `(string key)`  Sink a keyboard key |
-| `pressKey` | `void` | `(string key)`  Press a keyboard key |
-| `moveMouse` | `void` |  `(int x,int y)` Mouve mouse |
-| `rightClick` | `void` |  `(int x,int y)` Mouse right click |
-| `leftClick` | `void` |  `(int x,int y)` Mouse left click |
-| `getColor` | `string` |  `(int x,int y)` Get Hexadecimal color |
-| `waitForColor` | `void` |  `(int x,int y,string colorHex)` Stop bot until hex color exists at position |
 | `waitUntilProcessBounds` | `void` |  `(string processName,int width,int height)` Pause bot until process rect bounds is width * heigth |
 | `isProcessOpen` | `bool` |  `(string processName)` Return state of the process |
 | `centerProcess` | `void` |  `(string processName)` Center process windows relatively to screen size |
@@ -22,7 +14,7 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 | `log` | `void` |  `(string message)` Log **message** in the console |
 | `wait` | `void` |  `(int duration)` Wait (**duration** is in milliseconds) |
 
-# Image Api 
+# Client Api 
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
