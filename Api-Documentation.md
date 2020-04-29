@@ -39,15 +39,36 @@ LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/
 | :--- | :--- | :--- |
 | `waitUntilGameStart` | `void` |  Wait until the game start |
 | `detectSide` | `void` |  Detect team side |
-| `isBlueSide` | `void` | Return **True** if your player is blue side |
+| `getSide` | `SideEnum (Blue,Red)` | Return your game side |
+| `moveCenterScreen` | `void` | Right click on center of the camera screen |
+
+# `game.shop`
+
+| Function | Return Type | Description |
+| :--- | :--- | :--- |
+| `toogle` | `void` | Toogle shop open/close.  |
+| `buyItem` | `void` |`(int indice)` Buy an item in shop |
+
+# `game.camera`
+
+| Function | Return Type | Description |
+| :--- | :--- | :--- |
+| `toggleCamera` | `void` | Toogle camera locked / free.  |
+| `lockAlly` | `void` | `(int allyIndice)` Lock camera on ally no `allyIndice`. range is 1 to 5 |
+
+# `game.chat`
+
+| Function | Return Type | Description |
+| :--- | :--- | :--- |
+| `talk` | `void` |`(string message)` Talk in ally channel |
+
+# `game.player`
+
+| Function | Return Type | Description |
+| :--- | :--- | :--- |
 | `isPlayerAlive` | `bool` | Return **true** if your player is alive |
 | `getHealthPercent` | `int` | Return your player life percentage.  |
 | `getManaPercent` | `int` | Return your player mana percentage.  |
 | `castSpell` | `void` |  `(int indice,int x,int y)` Cast a spell at position (**x**,**y**). **indice** range is 1 (Q) to 4 (Ultimate)   |
 | `upgradeSpell` | `int` | `(int indice)` Upgrade a spell, **indice** range is 1 (Q) to 4 (Ultimate)    |
-| `toggleCamera` | `void` | Toogle camera locked / free.  |
-| `lockAlly` | `void` | `(int allyIndice)` Lock camera on ally no `allyIndice`. range is 1 to 5 |
-| `toogleShop` | `void` | Toogle shop open/close.  |
-| `buyItem` | `void` |`(int indice)` Buy an item in shop |
-| `talk` | `void` |`(string message)` Talk in ally channel |
-| `moveCenterScreen` | `void` | Right click on center of the camera screen |
+
