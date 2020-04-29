@@ -2,11 +2,14 @@
 
 * This league of legends bot will is totally free and opensource. 
 
-> The bot is stuck at `Waiting for the game to load` and cannot detect game client what can i do ?
+> The bot is stuck at `Waiting for the game to load` or 'Finding Match' and cannot detect game client what can i do ?
 
 
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
 * Start a game, `Options->Interface` and click `restore defaults`
+* `Options->Video' and 'Restore defaults'
+
+* Tips : The bot is not compatible with Windows 7 yet. And your client needs to be in english
 * If the bot is still stuck please `#developper` on discord ! 
 
 > How can i choose my champion when i start a coop game ?
