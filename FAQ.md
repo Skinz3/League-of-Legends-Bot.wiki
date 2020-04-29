@@ -7,7 +7,7 @@
 
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
 * Start a game, `Options->Interface` and click `restore defaults`
-* `Options->Video' and 'Restore defaults'
+* `Options->Video` and` Restore defaults`
 
 * Tips : The bot is not compatible with Windows 7 yet. And your client needs to be in english
 * If the bot is still stuck please `#developper` on discord ! 
