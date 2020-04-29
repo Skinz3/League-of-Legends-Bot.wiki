@@ -2,7 +2,7 @@
 
 * This league of legends bot will is totally free and opensource. 
 
-> The bot is stuck at `Waiting for the game to load` or 'Finding Match' and cannot detect game client what can i do ?
+> The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
 
 
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
