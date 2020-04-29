@@ -21,6 +21,7 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
 | `clickPlayButton` | `void` | Click the 'Play' button |
+| `clickAramButton` | `void` | Click the 'Aram' button |
 | `clickCoopvsIAText` | `void` | Click the 'Coop vs IA' button  |
 | `clickIntroText` | `void` |  Click the `Intro` button  |
 | `clickIntermediateText` | `void` | Click the `Intermediate` button  |
