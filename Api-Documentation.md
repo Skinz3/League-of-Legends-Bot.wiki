@@ -1,4 +1,4 @@
-LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/`)
+LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/`)
 
 # Bot Api
 
@@ -38,7 +38,8 @@ LeagueBot provide a C# Api that can be used in Lua scripts. (`Binaries/Patterns/
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
 | `waitUntilGameStart` | `void` |  Wait until the game start |
-| `isBlueSide` | `bool` |  Return **true** if your player is blue side |
+| `detectSide` | `void` |  Detect team side |
+| `isBlueSide` | `void` | Return **True** if your player is blue side |
 | `isPlayerAlive` | `bool` | Return **true** if your player is alive |
 | `getHealthPercent` | `int` | Return your player life percentage.  |
 | `getManaPercent` | `int` | Return your player mana percentage.  |
