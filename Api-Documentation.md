@@ -1,6 +1,6 @@
 LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/`)
 
-# Bot Api
+# `bot`
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
@@ -16,7 +16,7 @@ LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/
 | `inputWords` | `void` |  `(string words)` Press *words* keyboard keys |
 
 
-# Client Api 
+# `client`
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
@@ -33,7 +33,7 @@ LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/
 | `acceptMatch` | `void` | Accept a match  |
 | `selectFirstChampion` | `void` | Select the first champion in champion list  |
 
-# Game Api 
+# `game` 
 
 | Function | Return Type | Description |
 | :--- | :--- | :--- |
