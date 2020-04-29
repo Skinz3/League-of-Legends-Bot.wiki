@@ -6,3 +6,5 @@
    ![alt text](https://puu.sh/FyhP1/9c3a9c8aac.png) </br>
    ### Start \Binaries\LeagueBot.exe as Administrator.
    ### Type 'startAram' or 'startCoop'
+
+   ### If you have any issue, please check the FAQ or contact us on discord : [FAQ](https://github.com/Skinz3/League-Of-Legends-BOT/wiki/FAQ)
