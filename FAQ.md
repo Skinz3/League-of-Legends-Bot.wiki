@@ -4,8 +4,8 @@
 
 > The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
 
-
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
+* Remember your client has to be in **English**
 * Start a game, `Options->Interface` and click `restore defaults`
 * `Options->Video` and `Restore defaults`
 
