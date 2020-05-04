@@ -32,6 +32,8 @@ LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/
 | `lockChampion` | `void` | Lock selected champion , Click `Lock in` button  |
 | `acceptMatch` | `void` | Accept a match  |
 | `selectFirstChampion` | `void` | Select the first champion in champion list  |
+| `levelUp` | `bool` | Return **true** if your account level up  |
+| `questCompleted` | `bool` | Return **true** if your account complete a mission  |
 
 # `game` 
 
