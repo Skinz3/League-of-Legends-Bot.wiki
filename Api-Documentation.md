@@ -72,5 +72,5 @@ LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/
 | `getManaPercent` | `int` | Return your player mana percentage.  |
 | `castSpell` | `void` |  `(int indice,int x,int y)` Cast a spell at position (**x**,**y**). **indice** range is 1 (Q) to 4 (Ultimate)   |
 | `upgradeSpell` | `int` | `(int indice)` Upgrade a spell, **indice** range is 1 (Q) to 4 (Ultimate)    |
-etc
+
 
