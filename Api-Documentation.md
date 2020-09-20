@@ -1,6 +1,6 @@
 LeagueBot provide a C# Api that can be used in bot scripts. (`Binaries/Patterns/`)
 
-[This references are not up to date !]
+**[outdated]**
 
 # `bot`
 
