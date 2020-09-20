@@ -7,9 +7,7 @@
    ### Start `\Binaries\LeagueBot.exe` as Administrator.
    ### Type `startCoop`
    
-   > Is LeagueBot free ?
-
-* This league of legends bot will is totally free and opensource. 
+   ### Common issues
 
 > The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
 
