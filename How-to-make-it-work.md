@@ -5,7 +5,9 @@
    ### Now go to this screen: 
    ![alt text](https://puu.sh/FyhP1/9c3a9c8aac.png) </br>
    ### Start `\Binaries\LeagueBot.exe` as Administrator.
-   ### Type `startCoop`
+   ### Type `StartCoop`
+
+   ### Take a cup if tea
    
    ### Common issues
 
