@@ -29,3 +29,9 @@
 * If that doesn't solve the problem set your league settings manually:
 * In `Options->Video` Set **Resolution** to `1024*768` and **Windowed mode* to `Windowed`
 * In `Options->Interface` click `Restore Defaults`
+
+> Bot cannot start, there is a exception while loading Tesseract library
+
+* Download vc_redist x86
+
+> Still needs help ? Join our discord !
