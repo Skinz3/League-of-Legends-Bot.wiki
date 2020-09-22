@@ -30,7 +30,7 @@
 * In `Options->Video` Set **Resolution** to `1024*768` and **Windowed mode* to `Windowed`
 * In `Options->Interface` click `Restore Defaults`
 
-> Bot cannot start, there is a exception while loading Tesseract library
+> Bot cannot start, there is a exception when loading Tesseract library
 
 * Download vc_redist x86
 
