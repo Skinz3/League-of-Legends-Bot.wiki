@@ -7,9 +7,16 @@
    ### Start `\Binaries\LeagueBot.exe` as Administrator.
    ### Type `StartCoop`
 
-   ### Take a cup of tea
+   ### Take a cup of tea 🧁
    
    ### Common issues
+
+> Bot warning: `Unable to set league of legends settings. (Probably due to permission restrictions.)`
+
+* Try to run LeagueBot as administrator.
+* If that doesn't solve the problem set your league settings manually:
+* In `Options->Video` Set **Resolution** to `1024*768` and **Windowed mode* to `Windowed`
+* In Game : `Options->Interface` click `Restore Defaults`
 
 > The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
 
@@ -24,13 +31,6 @@
 > How can i choose my champion when i start a coop game ?
 
 * Go to `Binaries/Patterns/startCoop.lua` and modify variable `SELECTED_CHAMPION`
-
-> Bot warning: `Unable to set league of legends settings. (Probably due to permission restrictions.)`
-
-* Try to run LeagueBot as administrator.
-* If that doesn't solve the problem set your league settings manually:
-* In `Options->Video` Set **Resolution** to `1024*768` and **Windowed mode* to `Windowed`
-* In `Options->Interface` click `Restore Defaults`
 
 > Bot cannot start, there is a exception when loading Tesseract library
 
