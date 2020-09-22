@@ -7,7 +7,7 @@
    ### Start `\Binaries\LeagueBot.exe` as Administrator.
    ### Type `StartCoop`
 
-   ### Take a cup if tea
+   ### Take a cup of tea
    
    ### Common issues
 
