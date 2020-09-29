@@ -27,4 +27,4 @@
 > How can i choose my champion when i start a coop game ?
 
 * Go to `Binaries/Patterns/StartCoop.cs` and edit variable `Champions`
-* If the bot is still stuck please `#developper` on discord ! 
+* If the bot is still stuck ask `Skinz` on our discord server! 
