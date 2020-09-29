@@ -1,6 +1,6 @@
    ### Ensure your display settings are configured correctly
    ![alt text](https://i.imgur.com/h3BZVJX.png)  
-   ### Ensure you checked Stay signed in
+   ### Ensure you checked Stay signed in 
    ![alt text](https://i.imgur.com/1QkbrEP.png)  
    ### Now go to this screen: 
    ![alt text](https://puu.sh/FyhP1/9c3a9c8aac.png) </br>
@@ -21,19 +21,10 @@
 > The bot is stuck at `Waiting for the game to load` or `Finding Match` what can i do ?
 
 * Ensure that you have completed all of the client configuration steps [here](https://github.com/Skinz3/League-Of-Legends-BOT/blob/master/Readme.md#installation). 
-* Remember your client has to be in **English**
 * Start a game, `Options->Interface` and click `restore defaults`
 * `Options->Video` and `Restore defaults`
 
-* Other tips : The bot is not compatible with **Windows 7** yet. And your client needs to be in **English**
-* If the bot is still stuck please `#developper` on discord ! 
-
 > How can i choose my champion when i start a coop game ?
 
-* Go to `Binaries/Patterns/startCoop.lua` and modify variable `SELECTED_CHAMPION`
-
-> Bot cannot start, there is a exception when loading Tesseract library
-
-* Download vc_redist x86
-
-> Still needs help ? Join our discord !
+* Go to `Binaries/Patterns/StartCoop.cs` and edit variable `Champions`
+* If the bot is still stuck please `#developper` on discord ! 
